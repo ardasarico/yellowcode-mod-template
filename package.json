@@ -7,7 +7,7 @@
   },
   "devDependencies": {
     "@types/bun": "^1.4.4",
-    "@yellowcode/mod": "^0.5.3",
+    "@yellowcode/mod": "^0.7.1",
     "typescript": "^7.0.2"
   }
 }

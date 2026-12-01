@@ -6,7 +6,7 @@
       "name": "yellowcode-mod-hello",
       "devDependencies": {
         "@types/bun": "^1.4.4",
-        "@yellowcode/mod": "^0.5.3",
+        "@yellowcode/mod": "^0.7.1",
         "typescript": "^7.0.2",
       },
     },
@@ -142,7 +142,7 @@
 
     "@typescript/typescript-win32-x64": ["@typescript/typescript-win32-x64@7.0.2", "", { "os": "win32", "cpu": "x64" }, "sha512-0BQ3HkAHHlKLSp1qRvf3SUhGpGsDuhB/jgFw75guyqbxJqEaS0Cw/VFO8i2nHglJUzQCRtMMR/IBAKE3ETMC4g=="],
 
-    "@yellowcode/mod": ["@yellowcode/mod@0.5.3", "", { "dependencies": { "@opentui/core": "0.6.8", "@opentui/solid": "0.6.8", "solid-js": "1.9.12" } }, "sha512-8/lq3g5mD5IFD5YpZ1bqejCgix1Jg0Qe2CyuMUGCDaXIGpNy0DGSxJta7WRuRReQk4+YeTzUefCxCaHdW5eAEw=="],
+    "@yellowcode/mod": ["@yellowcode/mod@0.7.1", "", { "dependencies": { "@opentui/core": "0.6.8", "@opentui/solid": "0.6.8", "solid-js": "1.9.12" } }, "sha512-atUriM2wNmX7kuhIGRmKtAQaSZfMW66tbtKhQYsppXWOdzCwopLIb/NKNJwGyS4nKPFJZV3PpOBkw5Kj4fQaXw=="],
 
     "ansi-regex": ["ansi-regex@6.6.0", "", {}, "sha512-XZ5apbzreCbXSKwPjJstu8R0zOi247w3XYwWxtwBXgpZrCyc1Ka7p9/xY0A9/diMewmHbEKz+FIraWaEWjlN5g=="],
 

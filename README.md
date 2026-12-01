@@ -3,7 +3,9 @@
 A starting point for a [YellowCode](https://github.com/ardasarico/YellowCode) mod. It adds one slash command,
 `/hello [name]`, which shows `Hello: Hello, <name>` under the prompt.
 
-The mod API is described in [Mod API](https://github.com/ardasarico/YellowCode/blob/main/docs/mod-api.md).
+[Creating a mod](https://yellowcode.ardasari.co/docs/modding/creating-a-mod) walks through a first mod, and the
+[Mod API](https://yellowcode.ardasari.co/docs/modding/mod-api) lists everything a mod can add. `AGENTS.md` tells a
+coding agent how to work in this repo.
 
 ## Start
 
