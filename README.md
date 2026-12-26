@@ -3,8 +3,8 @@
 A starting point for a [YellowCode](https://github.com/ardasarico/YellowCode) mod. It adds one slash command,
 `/hello [name]`, which shows `Hello: Hello, <name>` under the prompt.
 
-[Creating a mod](https://yellowcode.ardasari.co/docs/modding/creating-a-mod) walks through a first mod, and the
-[Mod API](https://yellowcode.ardasari.co/docs/modding/mod-api) lists everything a mod can add. `AGENTS.md` tells a
+[A first mod](https://github.com/ardasarico/YellowCode/blob/main/docs/mod-api.md#a-first-mod) walks through one, and the
+[Mod API](https://github.com/ardasarico/YellowCode/blob/main/docs/mod-api.md) lists everything a mod can add. `AGENTS.md` tells a
 coding agent how to work in this repo.
 
 ## Start
@@ -22,7 +22,8 @@ Edit `yellowcode-mod.json`:
 - `name`: the name shown in `/mods`.
 - `version`: your mod's own version, like `0.1.0`.
 - `description`: one line, shown in `/mods`.
-- `api`: the range of mod API versions the mod works with. Leave it at `^0.2` until the API moves on.
+- `api`: the range of mod API versions the mod works with. `^1` holds until 2.0 and needs YellowCode 0.9 or newer. A mod
+  that uses something a later 1.x added names that version, like `^1.2`.
 - `agents`: `"any"`, or a list like `["claude"]` if the mod gives the agent tools or relies on one agent.
 - `entry`: the file to load, here `index.tsx`.
 - `screenshots`: up to 6 PNG or JPEG files in the repo, each at most 1 MB, shown on the
@@ -47,7 +48,7 @@ the mod in `/mods` to reload it.
 
 ## Get listed
 
-See [Publishing](https://yellowcode.ardasari.co/docs/modding/publishing). In short, a listed mod:
+See [Getting a mod listed](https://github.com/ardasarico/YellowCode/blob/main/docs/mod-api.md#getting-a-mod-listed). In short, a listed mod:
 
 - has `yellowcode-mod.json` at the root of a public GitHub repo,
 - does not load code from the network and does not update itself,

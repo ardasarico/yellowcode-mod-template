@@ -3,7 +3,7 @@
   "name": "Hello",
   "version": "0.1.0",
   "description": "Says hello.",
-  "api": "^0.2",
+  "api": "^1",
   "agents": "any",
   "entry": "index.tsx",
   "screenshots": ["screenshots/hello.png"]

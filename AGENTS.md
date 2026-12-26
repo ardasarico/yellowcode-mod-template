@@ -6,9 +6,9 @@ sections, dialogs, tool rows, code fences, overrides, tools for the agent and MC
 
 ## Read first
 
-- The API: <https://yellowcode.ardasari.co/docs/modding/mod-api>. Inside YellowCode, load the `yellowcode-mods` skill
+- The API: <https://github.com/ardasarico/YellowCode/blob/main/docs/mod-api.md>. Inside YellowCode, load the `yellowcode-mods` skill
   instead: it holds the API of the installed version and three example mods.
-- A walk-through: <https://yellowcode.ardasari.co/docs/modding/creating-a-mod>.
+- A walk-through: <https://github.com/ardasarico/YellowCode/blob/main/docs/mod-api.md#a-first-mod>.
 - The types are in `node_modules/@yellowcode/mod`. When they and the docs disagree, the types win.
 
 ## Files
