@@ -10,7 +10,7 @@ coding agent how to work in this repo.
 ## Start
 
 1. Click **Use this template** on GitHub and create your own repo from it.
-2. Clone it and install the types: `bun install`.
+2. Clone it and install the types with [Bun](https://bun.sh): `bun install`.
 3. Type-check with `bunx tsc`.
 
 ## Make it yours
@@ -40,7 +40,8 @@ Mods live in `~/.yellowcode/mods/<id>/` (under `$YELLOWCODE_HOME` when that is s
 named after the id:
 
 ```sh
-ln -s ~/code/my-mod ~/.yellowcode/mods/hello
+mkdir -p ~/.yellowcode/mods
+ln -s ~/code/my-mod ~/.yellowcode/mods/<id>
 ```
 
 Restart YellowCode, type `/hello world`, and open `/mods` to see the mod. After editing the entry file, press Ctrl+R on
